@@ -22,3 +22,32 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+
+# --- Internal workspace, docs & agent assets (not for public MIT repo) ---
+/doc/
+/rule/
+/.agents/
+/AGENTS.md
+/TASK_BOARD.md
+/.vscode/
+archived/
+
+# --- Secrets & local runtime configs ---
+.env
+.env.*
+config.toml
+*.local.toml
+
+# --- Local audio recordings, logs & stray Windows binaries ---
+*.wav
+*.pcm
+*.mp3
+*.log
+*.exe
+
+# --- OS & editor junk ---
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
